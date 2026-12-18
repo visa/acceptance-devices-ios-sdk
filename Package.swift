@@ -39,32 +39,32 @@ let package = Package(
         
         .binaryTarget(
             name: "ThinClient",
-            url: "https://repo.visa.com/mpos-releases/io/payworks/ttp-thinclient-ios-release/26.04.11/ttp-thinclient-ios-release-26.04.11.zip",
-            checksum: "d47371acb98416432e0577414caa06ba59631da93b9ee8551cc2bab8633eb34f"
+            url: "https://repo.visa.com/mpos-releases/io/payworks/ttp-thinclient-ios-release/26.09.00/ttp-thinclient-ios-release-26.09.00.zip",
+            checksum: "a20b0fd571c18eda96e14803a069252edae79925715de1715ccee76d351fbda4"
         ),
 
         .binaryTarget(
             name: "AuthModule",
-            url: "https://repo.visa.com/mpos-releases/io/payworks/com.visa.AuthModule/3.9.1/com.visa.AuthModule-3.9.1.zip",
-            checksum: "cc19221b3bcfda3810c8d657304c6eb7000e711ffd1e1fa298bbfe29dcf80564"
+            url: "https://repo.visa.com/mpos-releases/io/payworks/com.visa.AuthModule/3.10.0/com.visa.AuthModule-3.10.0.zip",
+            checksum: "77d433bd32bb662b48cf5155d1e00f2882ae921125e60bdf804e0e7bfdbba775"
         ),
 
         .binaryTarget(
             name: "CoreModule",
-            url: "https://repo.visa.com/mpos-releases/io/payworks/com.visa.CoreModule/3.9.1/com.visa.CoreModule-3.9.1.zip",
-            checksum: "177be2c95388a52fdfead5a4540a704af15ff66a563139166955e5d8ff44a957"
+            url: "https://repo.visa.com/mpos-releases/io/payworks/com.visa.CoreModule/3.10.0/com.visa.CoreModule-3.10.0.zip",
+            checksum: "148e802abad488681d6dd879250c00aa3b1b945a20e1d5c0da9716baf2900f99"
         ),
 
         .binaryTarget(
             name: "TapToPhone",
-            url: "https://repo.visa.com/mpos-releases/io/payworks/com.visa.TapToPhone/3.9.1/com.visa.TapToPhone-3.9.1.zip",
-            checksum: "797bd5823ffadbda683aa0815a874c896b2a1ae8b82bc8e9389634198d9a9caf"
+            url: "https://repo.visa.com/mpos-releases/io/payworks/com.visa.TapToPhone/3.10.0/com.visa.TapToPhone-3.10.0.zip",
+            checksum: "45ba27e80e04ee5b268b27b99c2d3162e2b2c192a92ad32621f18e8707eb9a57"
         ),
 
         .binaryTarget(
             name: "DefaultUI",
-            url: "https://repo.visa.com/mpos-releases/io/payworks/com.visa.DefaultUI/3.9.1/com.visa.DefaultUI-3.9.1.zip",
-            checksum: "dd83842c86211a7b677c409c6629487f8816beabb965bc0cf48ee6d80b2d566b"
+            url: "https://repo.visa.com/mpos-releases/io/payworks/com.visa.DefaultUI/3.10.0/com.visa.DefaultUI-3.10.0.zip",
+            checksum: "285394c85b25f2ca000ff7d23187d68cc6d15f519fb7a381d1cafb9ee829ebba"
         ),
 
         .binaryTarget(
@@ -75,8 +75,8 @@ let package = Package(
 
         .binaryTarget(
             name: "IOSDesignSystem",
-            url: "https://repo.visa.com/mpos-releases/io/payworks/com.visa.ios.designsystem/1.2.0/com.visa.ios.designsystem-1.2.0.zip",
-            checksum: "c8db4b6d37df5e447c9816053507b5314446ecec90e6b87ab3fc3848015dc084"
+            url: "https://repo.visa.com/mpos-releases/io/payworks/com.visa.ios.designsystem/1.3.0/com.visa.ios.designsystem-1.3.0.zip",
+            checksum: "4c284d74a654217629771bc48f6c5446aeda1aa1051c7228f84e4006f0eeb42e"
         ),
         .target(
             name: "MposUI",

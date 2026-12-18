@@ -13,5 +13,5 @@ public struct MposUI {
     public init() {}
     
     /// Version of the MposUI module
-    public static let version = "3.9.1"
+    public static let version = "3.10.0"
 }
